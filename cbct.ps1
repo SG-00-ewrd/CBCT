@@ -710,6 +710,6 @@ Write-Host "Project '$Name' created successfully at: $ProjectPath" -ForegroundCo
 
 $run_path = Join-Path ($ProjectPath) "run.ps1"
 
-& $run_path -Debug -BuildOnly
+& $run_path -Config Debug -BuildOnly
 
 Write-Host "Project initialization complete" -ForegroundColor Green
