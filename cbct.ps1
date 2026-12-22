@@ -707,3 +707,9 @@ Set-Content `
 code $ProjectPath
 
 Write-Host "Project '$Name' created successfully at: $ProjectPath" -ForegroundColor Green
+
+$run_path = Join-Path ($ProjectPath) "run.ps1"
+
+& $run_path -Debug -BuildOnly
+
+Write-Host "Project initialization complete" -ForegroundColor Green
